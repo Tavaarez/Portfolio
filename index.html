@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Davi Tavares - Portfólio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav-inner" aria-label="Principal">
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <ul id="main-menu" class="menu" role="menu">
+        <li role="none"><a role="menuitem" href="#intro">INÍCIO</a></li>
+        <li role="none"><a role="menuitem" href="#sobre">SOBRE MIM</a></li>
+        <li role="none"><a role="menuitem" href="#habilidades">HABILIDADES</a></li>
+        <li role="none"><a role="menuitem" href="#projetos">PROJETOS</a></li>
+        <li role="none"><a role="menuitem" href="#contato">CONTATO</a></li>
+      </ul>
+
+      <button id="themeToggle" class="curriculo-btn" type="button" aria-pressed="true" title="Alternar tema">Modo claro</button>
+
+      <a href="./Curriculo_Moderno_Davi_Montalvao.pdf" class="curriculo-btn" target="_blank" rel="noopener">MEU CURRÍCULO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro" class="intro">
+      <div class="text">
+        <p class="ola">Oi, meu nome é</p>
+        <h1>Davi Tavares</h1>
+        <p class="descricao">Estudante técnico em informática</p>
+      </div>
+      <div class="foto" aria-hidden="false">
+        <img src="minha-foto.jpg" alt="Foto de Davi Tavares" class="foto-img">
+      </div>
+    </section>
+
+    <section id="sobre" class="about section">
+      <div class="about-inner">
+        <div class="about-card about-card-full">
+          <div class="about-text-card">
+            <p class="ola">Sobre mim</p>
+            <h2>Davi Tavares</h2>
+            <p class="descricao about-desc">
+              Estudante do ensino médio com forte interesse em programação e banco de dados.
+              Busco uma oportunidade de estágio para aplicar e expandir meus conhecimentos em tecnologia,
+              contribuindo com a equipe e adquirindo experiência prática no setor.
+            </p>
+            <ul class="about-list">
+              <li><strong>Formação:</strong> Técnico em informática (ensino médio)</li>
+              <li><strong>Interesses:</strong> Programação • Banco de dados</li>
+              <li><strong>Disponível para:</strong> Estágio e projetos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="skills section">
+      <div class="skills-inner">
+        <div class="skills-header">
+          <p class="ola">Habilidades</p>
+          <h2>Competências</h2>
+        </div>
+
+        <div class="skills-content">
+          <div class="skills-list">
+            <h3>Programação</h3>
+            <ul>
+              <li>ADVPL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>C#</li>
+            </ul>
+
+            <h3>Banco de Dados</h3>
+            <ul>
+              <li>SQL básico (SELECT, INSERT, UPDATE, DELETE)</li>
+              <li>Normalização de dados</li>
+            </ul>
+
+            <h3>Ferramentas</h3>
+            <ul>
+              <li>SQL Server</li>
+              <li>MySQL</li>
+            </ul>
+
+            <h3>Outros</h3>
+            <ul>
+              <li>Lógica de Programação</li>
+              <li>Sistemas Operacionais: Instalação e configuração do Windows</li>
+            </ul>
+          </div>
+
+          <div class="skills-bars" aria-hidden="false">
+            <div class="skill">
+              <div class="skill-head"><span>HTML / CSS</span><span>60%</span></div>
+              <div class="skill-bar"><div data-width="60%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-head"><span>ADVPL</span><span>85%</span></div>
+              <div class="skill-bar"><div data-width="85%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-head"><span>C#</span><span>65%</span></div>
+              <div class="skill-bar"><div data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-head"><span>SQL</span><span>75%</span></div>
+              <div class="skill-bar"><div data-width="75%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-head"><span>Lógica de Programação</span><span>80%</span></div>
+              <div class="skill-bar"><div data-width="80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- nova seção: projetos -->
+    <section id="projetos" class="projects section">
+      <div class="projects-inner">
+        <div class="projects-header" style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+          <div>
+            <p class="ola">Projetos</p>
+            <h2>Alguns trabalhos</h2>
+          </div>
+          <div>
+            <a class="github-btn" href="https://github.com/Tavaarez" target="_blank" rel="noopener">Meu GitHub</a>
+          </div>
+        </div>
+
+        <div class="projects-grid" role="list">
+          <article class="project-card" role="listitem">
+            <div class="project-body">
+              <h3 class="project-title">Máscara JS com LocalStorage</h3>
+              <p class="project-desc">Formulário com máscaras em inputs (CEP, CPF, telefone), validação simples e armazenamento dos registros no localStorage.</p>
+              <div class="project-tags"><span>HTML</span><span>JS</span><span>LocalStorage</span></div>
+              <div class="project-actions">
+                <a href="../mascara%20js/index.html" target="_blank" rel="noopener">Abrir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <div class="project-body">
+              <h3 class="project-title">Portfólio Pessoal</h3>
+              <p class="project-desc">Layout responsivo com animações, navegação suave e barras de habilidade.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <div class="project-actions">
+                <a href="#" target="_blank" rel="noopener">Abrir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem">
+            <div class="project-body">
+              <h3 class="project-title">Simulação de Site — Modal, Darkmode e Cadastro</h3>
+              <p class="project-desc">Exemplo de site com modal de cadastro, troca de tema (darkmode) e persistência de dados via localStorage — ideal para demonstrar interatividade.</p>
+              <div class="project-tags"><span>API</span><span>Fetch</span><span>JS</span></div>
+              <div class="project-actions">
+                <a href="../localstorage/index.html" target="_blank" rel="noopener">Abrir</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- nova seção: contato -->
+    <section id="contato" class="contact section">
+      <div class="contact-inner" style="max-width:900px;margin:0 auto;padding:1rem;">
+        <p class="ola">Contato</p>
+        <h2>Fale comigo</h2>
+
+        <form id="contatoForm" novalidate>
+          <div class="form-row">
+            <label for="contato-nome">Nome</label>
+            <input id="contato-nome" name="nome" type="text" required maxlength="100" placeholder="Seu nome">
+          </div>
+
+          <div class="form-row">
+            <label for="contato-telefone">Telefone</label>
+            <input id="contato-telefone" name="telefone" type="tel" required placeholder="(99)99999-9999" maxlength="15" inputmode="tel">
+          </div>
+
+          <div class="form-row">
+            <label for="contato-email">E‑mail</label>
+            <input id="contato-email" name="email" type="email" required placeholder="seu@exemplo.com">
+          </div>
+
+          <div class="form-row">
+            <label for="contato-mensagem">Mensagem</label>
+            <textarea id="contato-mensagem" name="mensagem" required rows="5" maxlength="1000" placeholder="Escreva sua mensagem"></textarea>
+          </div>
+
+          <div style="display:flex;gap:0.6rem;align-items:center;margin-top:0.75rem;">
+            <button type="submit" class="curriculo-btn">Enviar</button>
+            <button type="button" id="contatoLimpar" class="curriculo-btn" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.08)">Limpar</button>
+            <div id="contato-status" aria-live="polite" style="margin-left:12px;color:#d7d7d7;font-size:0.95rem"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- modal de confirmação -->
+    <dialog id="confirmModal" aria-labelledby="confirmTitle" aria-modal="true">
+      <button id="confirmClose" class="bobao2" type="button" aria-label="Fechar">&times;</button>
+      <h3 id="confirmTitle">Mensagem enviada</h3>
+      <p>Obrigado! Sua mensagem foi salva localmente. Responderei em breve.</p>
+      <div style="margin-top:12px;">
+        <button id="confirmOk" type="button" class="curriculo-btn">Fechar</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- rodapé -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p><a href="tel:+5531997838948" aria-label="Ligar para Davi">+55 (31) 99783-8948</a></p>
+        <p>Instagram: <a href="https://instagram.com/davitavarez" target="_blank" rel="noopener">@davitavarez</a></p>
+      </div>
+      <div class="footer-copy">
+        <p>© 2025 Davi Tavares</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
